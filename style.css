@@ -1,0 +1,253 @@
+/*Reset básico*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #000000; /* Fundo escuro principal */
+    color: #e0e0e0;
+    line-height: 1.6;
+    padding-bottom: 80px;
+}
+
+/*Cabeçalho do Topo*/
+.cabecalho-topo {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #000000;
+}
+
+.cabecalho-topo h1 {
+    color: #31ff2a;
+    font-size: 2.5rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+}
+
+.cabecalho-topo p {
+    color: #a0a0a0;
+    font-size: 1rem;
+}
+
+/*Menu Sticky*/
+.menu-principal {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: #070707;
+    border-bottom: 2px solid #31ff2a; 
+    padding: 15px 0;
+}
+
+.menu-principal ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.menu-principal a {
+    color: #e0e0e0;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: color 0.3s;
+}
+
+.menu-principal a:hover {
+    color: #31ff2a;
+}
+
+/*Container Principal*/
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/*Imagem, Selo e Destaque*/
+.secao-imagem {
+    margin-bottom: 40px;
+}
+
+.container-imagem {
+    position: relative;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.imagem-principal {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/*Selo Sobreposto*/
+.selo-ingressos {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background-color: #ff2a6d;
+    color: white;
+    padding: 8px 16px;
+    font-weight: bold;
+    font-size: 0.85rem;
+    border-radius: 4px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/*Destaque Sobreposto*/
+.destaque-edicao {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    background-color: rgba(18, 18, 18, 0.85);
+    color: #ffffff;
+    padding: 10px 20px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    border-left: 4px solid #31ff2a;
+    z-index: 10; /* Garante sobreposição */
+}
+
+/*Cards Escuros das Seções */
+.card-escuro {
+    background-color: #1e1e1e;
+    border-radius: 8px;
+    padding: 30px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    position: relative;
+}
+
+/*Linha lateral esquerda em todos os cards*/
+.card-escuro::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 4px;
+    height: 100%;
+    background-color:#31ff2a;
+    border-top-left-radius: 8px;
+    border-bottom-left-radius: 8px;
+}
+
+.card-escuro h2 {
+    color: #31ff2a;
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.card-escuro p {
+    color: #cccccc;
+    font-size: 1rem;
+    margin-bottom: 10px;
+}
+
+/*Informações do Evento*/
+.info-lista p {
+    margin-bottom: 12px;
+}
+
+.info-lista strong {
+    color: #ffffff;
+}
+
+/*Atrações*/
+.lista-atracoes {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.card-atracao {
+    background-color: #2a2a2a; /* Cinza um pouco mais claro para os cards internos */
+    padding: 20px;
+    border-radius: 6px;
+    transition: background-color 0.3s;
+}
+
+.card-atracao:hover {
+    background-color: #333333;
+}
+
+.card-atracao h3 {
+    color: #ffffff;
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.card-atracao p {
+    color: #888888;
+    font-size: 0.9rem;
+    margin-bottom: 0;
+}
+
+/*Área com Rolagem*/
+.caixa-regras {
+    height: 200px;
+    overflow-y: auto;
+    padding-right: 15px; /*Espaço para a barra de rolagem não cobrir o texto*/
+}
+
+.caixa-regras p {
+    color: #aaaaaa;
+    font-size: 0.95rem;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+/*Estilizaçao da barra de rolagem*/
+.caixa-regras::-webkit-scrollbar {
+    width: 6px;
+}
+.caixa-regras::-webkit-scrollbar-track {
+    background: #1a1a1a;
+    border-radius: 3px;
+}
+.caixa-regras::-webkit-scrollbar-thumb {
+    background: #555;
+    border-radius: 3px;
+}
+.caixa-regras::-webkit-scrollbar-thumb:hover {
+    background: #31ff2a;
+}
+
+/*Rodape*/
+.rodape {
+    text-align: center;
+    padding: 30px 20px;
+    color: #888;
+    font-size: 0.9rem;
+    border-top: 1px solid #333;
+}
+
+/*Botão Fixo*/
+.botao-fixo {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background-color: #ff2a6d;
+    color: white;
+    padding: 15px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1rem;
+    border-radius: 5px;
+    box-shadow: 0 4px 15px rgba(255, 42, 109, 0.4);
+    z-index: 1001;
+    transition: background-color 0.3s;
+}
+
+.botao-fixo:hover {
+    background-color: #d81b60;
+}
